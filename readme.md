@@ -217,6 +217,8 @@ Reputable stores known for offering high-quality hardware, organized alphabetica
 
 - [MeshSat](https://github.com/meshsat/meshsat) - An open-source gateway for a Raspberry Pi that bridges a Meshtastic mesh to Iridium satellite, SMS, APRS, TAK and Reticulum, so messages can leave the mesh when there's no internet.
 
+- [ridgehop](https://github.com/Joaquincuevas/ridgehop) - A command-line tool and MCP server that checks whether one node reaches another over real terrain (Copernicus GLO-30, ITM / Longley-Rice), suggests repeater sites, computes coverage and checks every pair of nodes in a mesh.
+
 
 ## Standalone Firmware
 
