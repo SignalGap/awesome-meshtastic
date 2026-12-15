@@ -88,6 +88,7 @@ These repositories offer various client applications for different platforms.
 - [Meshtastic-Apple](https://gitHub.com/meshtastic/Meshtastic-Apple) - iOS, iPadOS & macOS Clients for Meshtastic.
 - [Meshtastic-Android](https://gitHub.com/meshtastic/Meshtastic-Android) - Android app for Meshtastic.
 - [network-management-client](https://gitHub.com/meshtastic/network-management-client) - Desktop client for offline deployment and mesh network management.
+- [Mesh Radio Tool](https://github.com/rforesyth-alt/mesh-radio-dashboard) - Local desktop dashboard for messaging, mapping and monitoring up to six Meshtastic or MeshCore radio panels on Windows, macOS and Linux.
 
 
 ### Device Interaction and Integrations
