@@ -88,7 +88,6 @@ These repositories offer various client applications for different platforms.
 - [Meshtastic-Apple](https://gitHub.com/meshtastic/Meshtastic-Apple) - iOS, iPadOS & macOS Clients for Meshtastic.
 - [Meshtastic-Android](https://gitHub.com/meshtastic/Meshtastic-Android) - Android app for Meshtastic.
 - [network-management-client](https://gitHub.com/meshtastic/network-management-client) - Desktop client for offline deployment and mesh network management.
-- [Mesh Radio Tool](https://github.com/rforesyth-alt/mesh-radio-dashboard) - Local desktop dashboard for messaging, mapping and monitoring up to six Meshtastic or MeshCore radio panels on Windows, macOS and Linux.
 
 
 ### Device Interaction and Integrations
@@ -197,6 +196,8 @@ Reputable stores known for offering high-quality hardware, organized alphabetica
 
 
 ## Software Projects
+
+- [Mesh Radio Tool](https://github.com/rforesyth-alt/mesh-radio-dashboard) - Independent desktop dashboard for messaging, mapping, monitoring and comparing up to six Meshtastic or MeshCore radios on Windows, macOS and Linux.
 
 - [How to Visualize Meshtastic Telemetry on Grafana](https://hackaday.io/project/202156-how-to-visualize-meshtastic-telemetry-on-grafana) - Integrates Meshtastic telemetry data with Grafana through Telemetry Harbor, enabling real-time visualization and analysis of device metrics and location data.
 
