@@ -199,6 +199,8 @@ Reputable stores known for offering high-quality hardware, organized alphabetica
 
 ## Software Projects
 
+- [Mesh Radio Tool](https://github.com/rforesyth-alt/mesh-radio-dashboard) - Independent desktop dashboard for messaging, mapping, monitoring and comparing up to six Meshtastic or MeshCore radios on Windows, macOS and Linux.
+
 - [How to Visualize Meshtastic Telemetry on Grafana](https://hackaday.io/project/202156-how-to-visualize-meshtastic-telemetry-on-grafana) - Integrates Meshtastic telemetry data with Grafana through Telemetry Harbor, enabling real-time visualization and analysis of device metrics and location data.
 
 - [MultiMesh](https://gitHub.com/paulocode/multimesh) - The source code for a cross-platform Meshtastic mobile app for iOS and Android, built using Flutter.
